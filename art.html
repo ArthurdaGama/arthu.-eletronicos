@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arthu Eletrônicos | Inovação e Tecnologia</title>
+    <style>
+        /* Estilos Base */
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; background-color: #f8f9fa; color: #333; }
+        header { background: linear-gradient(135deg, #0078d4, #005a9e); color: white; padding: 40px 20px; text-align: center; }
+        
+        /* Vitrine de Produtos */
+        .container { display: flex; flex-wrap: wrap; justify-content: center; padding: 40px 20px; }
+        .card { 
+            background: white; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            margin: 15px; width: 260px; text-align: center; padding: 20px; transition: 0.3s;
+        }
+        .card:hover { transform: translateY(-8px); box-shadow: 0 8px 25px rgba(0,0,0,0.15); }
+        .card img { max-width: 100%; height: 160px; object-fit: contain; margin-bottom: 15px; }
+        .price { color: #28a745; font-size: 1.4rem; font-weight: bold; margin: 10px 0; }
+        .btn-buy { 
+            display: block; background: #0078d4; color: white; 
+            padding: 12px; text-decoration: none; border-radius: 6px; font-weight: 600;
+        }
+
+        /* --- NOVA SEÇÃO: LOJAS PARCEIRAS --- */
+        .parceiros-section {
+            background-color: #ffffff;
+            padding: 50px 20px;
+            text-align: center;
+            border-top: 1px solid #eee;
+        }
+        .parceiros-section h2 { color: #666; font-size: 1.2rem; margin-bottom: 30px; text-transform: uppercase; letter-spacing: 2px; }
+        .parceiros-grid {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            opacity: 0.7; /* Efeito de marcas parceiras */
+        }
+        .parceiro-item {
+            font-weight: bold;
+            color: #888;
+            font-size: 1.1rem;
+            filter: grayscale(100%);
+            transition: 0.3s;
+        }
+        .parceiro-item:hover { filter: grayscale(0%); opacity: 1; color: #0078d4; }
+
+        /* Rodapé Final */
+        footer { background: #1a1a1a; color: #ccc; padding: 30px 20px; text-align: center; font-size: 0.9rem; }
+        footer strong { color: white; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Arthu Eletrônicos</h1>
+    <p>Tecnologia de ponta com garantia e confiança</p>
+</header>
+
+<!-- Produtos -->
+<div class="container">
+    <div class="card">
+        <img src="image/sansung.png" alt="Notebook">
+        <h3>samsung j7 prime 2</h3>
+        <p class="price">R$ 1.0000</p>
+        <a href="smat.buy.html" class="btn-buy">Ver Detalhes</a>
+    </div>
+
+    <div class="card">
+        <img src="image/ifone.png" alt="Tablet">
+        <h3>ifone 9"</h3>
+        <p class="price">R$ 1.200,00</p>
+        <a href="smat.buy.html" class="btn-buy">Ver Detalhes</a>
+    </div>
+</div>
+
+<<!-- Aba de Lojas Parceiras Clicável -->
+<section class="parceiros-section">
+    <h2>Nossos Parceiros Oficiais</h2>
+    <div class="parceiros-grid">
+        
+        <a href="https://www.samsung.com/br/" target="_blank">
+            <div class="parceiro-item">sansung</div>
+        </a>
+
+        <a href="https://www.apple.com/br/" target="_blank">
+            <div class="parceiro-item">apple</div>
+        </a>
+
+        <a href="https://www.microsoft.com/pt-br" target="_blank">
+            <div class="parceiro-item">microsoft</div>
+        </a>
+
+        
+
+            <a href="https://www.lenovo.com/br/pt/p/phones/moto/thinkphone/xt2309-2/pmipmfq33m7?orgRef=https%253A%252F%252Fwww.google.com%252F&srsltid=AfmBOoqbpuSfxmXekOoINp6C8Bjkcn4x1fSmbug_du5AcKOs7IUv-euo" target="_blank">
+            <div class="parceiro-item">lenovo motorola</div>
+        </a>
+
+    </div>
+</section>
+
+
+<footer>
+    <p><strong>Arthu Eletrônicos</strong> - </p>
+    <p>artt.gama@gmail.com</p>
+    <p>&copy; 2024 Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
